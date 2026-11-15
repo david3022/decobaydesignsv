@@ -21,11 +21,21 @@ const bathImages = [
   "https://live.staticflickr.com/65535/55647793824_0afa0613b1_b.jpg",
 ];
 
+/* Asignación corregida según la realidad de cada foto:
+   - bathImages[0] → Powder Room
+   - bathImages[1] → Primary Bathroom
+   - bathImages[2] → Secondary Bathroom
+   (bathImages[3..5] se usan en los carruseles de la sección Bathrooms)
+*/
+const powderRoomImage = bathImages[0];
+const primaryBathImage = bathImages[1];
+const secondaryBathImage = bathImages[2];
+
 const kitchenTallImages = [
   "https://live.staticflickr.com/65535/55647793819_5df57f1155_b.jpg",
 ];
 
-// Imagen TEMPORAL de mujer profesional sonriente (Unsplash, uso libre)
+// Imagen TEMPORAL de mujer profesional sonriente (Pexels, uso libre)
 // Reemplazar por foto real del founder cuando esté disponible
 const founderPhoto =
   "https://images.pexels.com/photos/6980994/pexels-photo-6980994.jpeg";
@@ -314,7 +324,17 @@ function BroadwayPage() {
             <div className="max-w-7xl mx-auto px-6 lg:px-10 pb-8 md:pb-14 w-full text-white">
               <p className="kicker !text-white/80">Featured project · Alameda County, California</p>
               <h1 className="mt-3 text-4xl md:text-6xl lg:text-7xl leading-[0.95] max-w-3xl">
-                Broadway — a <em className="italic text-accent">historic</em> residence, renewed.
+                Broadway — a{" "}
+                <em
+                  className="italic text-accent"
+                  style={{
+                    textShadow:
+                      "0 2px 8px rgba(0,0,0,0.55), 0 1px 2px rgba(0,0,0,0.65)",
+                  }}
+                >
+                  historic
+                </em>{" "}
+                residence, renewed.
               </h1>
               <p className="mt-4 max-w-xl text-white/85 text-sm md:text-base">
                 Four areas reborn within an existing historic home — kitchen, primary bath,
@@ -346,58 +366,43 @@ function BroadwayPage() {
           </div>
 
           <div className="reveal grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {[kitchenImages.d, kitchenTallImages[0]].map((src, i) => (
-              <button
-                key={src}
-                type="button"
-                onClick={() => openLightbox(src, `Broadway detail ${i + 1}`)}
-                className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-muted"
-              >
-                <img
-                  src={src}
-                  alt={`Broadway detail ${i + 1}`}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-                <span className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
-              </button>
-            ))}
-          </div>
-        </section>
+  {/* Primera imagen → 3D rendering (tag arriba a la izquierda) */}
+  <button
+    type="button"
+    onClick={() => openLightbox(kitchenImages.d, "Broadway 3D rendering")}
+    className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-muted"
+  >
+    <img
+      src={kitchenImages.d}
+      alt="Broadway 3D rendering detail"
+      loading="lazy"
+      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+    />
+    <span className="absolute top-2 left-2 z-10 rounded-full bg-black/65 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-white backdrop-blur-sm">
+      3D Rendering
+    </span>
+    <span className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
+  </button>
 
-        {/* ============ MEET THE FOUNDER ============ */}
-        {/* <section className="max-w-7xl mx-auto px-6 lg:px-10 mt-20 md:mt-28">
-          <div className="reveal grid gap-10 md:grid-cols-[1fr_1.2fr] md:items-center rounded-2xl border border-border bg-card overflow-hidden">
-            <div className="relative aspect-[4/5] md:aspect-auto md:h-full bg-muted">
-              <img
-                src={founderPhoto}
-                alt="Founder and principal designer of DECOBAY Interiors, smiling"
-                className="h-full w-full object-cover"
-                loading="lazy"
-              />
-            </div>
-            <div className="p-8 md:p-12">
-              <p className="kicker">Behind DECOBAY</p>
-              <h2 className="mt-3 text-3xl md:text-4xl leading-tight">
-                A personal approach to <em className="italic text-accent">timeless</em> design.
-              </h2>
-              <p className="mt-5 text-muted-foreground">
-                At DECOBAY Interiors, every project begins with listening. We believe a renovation
-                is more than construction — it's a collaboration between the home, its history and
-                the people who live in it.
-              </p>
-              <p className="mt-4 text-muted-foreground">
-                With a background in interior architecture and a deep respect for California's
-                historic homes, our founder leads each project personally — from the first sketch
-                to the final walkthrough.
-              </p>
-              <div className="mt-6">
-                <p className="font-medium">DECOBAY Interiors LLC</p>
-                <p className="text-sm text-muted-foreground">Founder & Principal Designer</p>
-              </div>
-            </div>
-          </div>
-        </section> */}
+  {/* Segunda imagen → Real (tag arriba a la izquierda) */}
+  <button
+    type="button"
+    onClick={() => openLightbox(kitchenTallImages[0], "Broadway real photo")}
+    className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-muted"
+  >
+    <img
+      src={kitchenTallImages[0]}
+      alt="Broadway real photo detail"
+      loading="lazy"
+      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+    />
+    <span className="absolute top-2 left-2 z-10 rounded-full bg-emerald-600/85 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-white backdrop-blur-sm">
+      Real
+    </span>
+    <span className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
+  </button>
+</div>
+        </section>
 
         {/* ============ SCOPE OF WORK ============ */}
         <section className="max-w-7xl mx-auto px-6 lg:px-10 mt-20 md:mt-28">
@@ -420,19 +425,19 @@ function BroadwayPage() {
                 title: "Primary Bathroom",
                 body:
                   "Shower, vanity, flooring, plumbing fixtures, lighting and finishes.",
-                img: bathImages[0],
+                img: primaryBathImage,
               },
               {
                 title: "Secondary Bathroom",
                 body:
                   "Renovation of fixtures, cabinetry, tile, lighting and finishes.",
-                img: bathImages[1],
+                img: secondaryBathImage,
               },
               {
                 title: "Powder Room",
                 body:
                   "Vanity, toilet, decorative finishes, lighting and accessories.",
-                img: bathImages[2],
+                img: powderRoomImage,
               },
             ].map((item, i) => (
               <article
@@ -532,6 +537,7 @@ function BroadwayPage() {
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2 md:items-start">
+            {/* Carrusel principal — Primary Bathroom */}
             <div className="reveal">
               <Carousel
                 images={bathImages.slice(0, 3)}
@@ -544,6 +550,7 @@ function BroadwayPage() {
               </p>
             </div>
 
+            {/* Carrusel secundario — Secondary Bath & Powder Room */}
             <div className="reveal">
               <Carousel
                 images={bathImages.slice(3)}
