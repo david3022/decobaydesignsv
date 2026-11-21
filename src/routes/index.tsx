@@ -118,7 +118,7 @@ function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-background/40" />
       </div>
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10 pb-20 md:pb-32 w-full flex flex-col items-center">
-        
+
         {/* Eslogan centrado en la parte superior con la misma fuente y estilo tipográfico del título */}
         <p className="reveal reveal-fade text-2xl md:text-3xl lg:text-4xl italic text-accent font-display mb-4">
            Architectural &amp; Interior Design Firm
@@ -140,7 +140,7 @@ function Hero() {
 
         {/* <p className="reveal reveal-up mt-6 max-w-xl text-lg md:text-xl text-muted-foreground font-medium leading-relaxed">
           <em className="font-display italic font-semibold text-accent not-italic-none">
-            DECOBAY INTERIORS 
+            DECOBAY INTERIORS
           </em>{" "}
           Shaping warm, and timeless residential and commercial spaces — from
           architectural concept to procurement and full execution.
@@ -517,29 +517,30 @@ function FreeConsultation() {
 
 function BBBAccreditation() {
   return (
-    <section className="py-12 border-y border-border/50 bg-muted/20 px-6 lg:px-10">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-        <div className="flex items-center gap-6">
-          <div className="shrink-0 w-20 h-20 md:w-24 md:h-24 aspect-square overflow-hidden rounded-sm border border-border/60 bg-background p-2 flex items-center justify-center">
-            <img
-              src={bbb}
-              alt="Better Business Bureau Accredited Business"
-              className="w-full h-full object-contain aspect-square"
-            />
-          </div>
-          <div>
-            <p className="kicker reveal reveal-fade">Trust & Excellence</p>
-            <h3 className="reveal reveal-up text-2xl md:text-3xl mt-1">
-              Accredited by the <em className="italic text-accent">Better Business Bureau</em>
-            </h3>
-            <p className="reveal reveal-up text-sm md:text-base text-muted-foreground mt-1 max-w-xl">
-              We are proud to be a BBB Accredited business, committed to the highest standards of
-              integrity, transparency, and architectural service quality across the Bay Area.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section> </section>
+    // <section className="py-12 border-y border-border/50 bg-muted/20 px-6 lg:px-10">
+    //   <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+    //     <div className="flex items-center gap-6">
+    //       <div className="shrink-0 w-20 h-20 md:w-24 md:h-24 aspect-square overflow-hidden rounded-sm border border-border/60 bg-background p-2 flex items-center justify-center">
+    //         <img
+    //           src={bbb}
+    //           alt="Better Business Bureau Accredited Business"
+    //           className="w-full h-full object-contain aspect-square"
+    //         />
+    //       </div>
+    //       <div>
+    //         <p className="kicker reveal reveal-fade">Trust & Excellence</p>
+    //         <h3 className="reveal reveal-up text-2xl md:text-3xl mt-1">
+    //           Accredited by the <em className="italic text-accent">Better Business Bureau</em>
+    //         </h3>
+    //         <p className="reveal reveal-up text-sm md:text-base text-muted-foreground mt-1 max-w-xl">
+    //           We are proud to be a BBB Accredited business, committed to the highest standards of
+    //           integrity, transparency, and architectural service quality across the Bay Area.
+    //         </p>
+    //       </div>
+    //     </div>
+    //   </div>
+    //</section>
   );
 }
 

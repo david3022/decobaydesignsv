@@ -18,7 +18,7 @@ export function Footer() {
           </p>
           
           {/* Sello BBB */}
-          <div className="mt-6 flex items-center gap-3 pt-4 border-t border-border/40">
+          {/* <div className="mt-6 flex items-center gap-3 pt-4 border-t border-border/40">
             <img
               src={bbb}
               alt="Better Business Bureau Accredited Business"
@@ -28,7 +28,7 @@ export function Footer() {
               <p className="text-xs font-medium text-foreground">BBB Accredited Business</p>
               <p className="text-[11px] text-muted-foreground">Better Business Bureau Approved</p>
             </div>
-          </div>
+          </div> */}
         </div>
 
         <nav aria-label="Site" className="text-sm space-y-2">

@@ -31,14 +31,11 @@ const powderRoomImage = bathImages[0];
 const primaryBathImage = bathImages[1];
 const secondaryBathImage = bathImages[2];
 
-const kitchenTallImages = [
-  "https://live.staticflickr.com/65535/55647793819_5df57f1155_b.jpg",
-];
+const kitchenTallImages = ["https://live.staticflickr.com/65535/55647793819_5df57f1155_b.jpg"];
 
 // Imagen TEMPORAL de mujer profesional sonriente (Pexels, uso libre)
 // Reemplazar por foto real del founder cuando esté disponible
-const founderPhoto =
-  "https://images.pexels.com/photos/6980994/pexels-photo-6980994.jpeg";
+const founderPhoto = "https://images.pexels.com/photos/6980994/pexels-photo-6980994.jpeg";
 
 const projectAddress = {
   line1: "350 Sansome St",
@@ -66,7 +63,10 @@ export const Route = createFileRoute("/broadway")({
         content:
           "historic residence renovation, Alameda County interior design, California kitchen renovation, bathroom renovation, powder room, DECOBAY Interiors",
       },
-      { property: "og:title", content: "Broadway Residence — Historic Renovation | DECOBAY Interiors" },
+      {
+        property: "og:title",
+        content: "Broadway Residence — Historic Renovation | DECOBAY Interiors",
+      },
       {
         property: "og:description",
         content:
@@ -119,7 +119,12 @@ export const Route = createFileRoute("/broadway")({
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://decobayinteriors.com/" },
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Home",
+              item: "https://decobayinteriors.com/",
+            },
             {
               "@type": "ListItem",
               position: 2,
@@ -247,15 +252,7 @@ function Carousel({
 /* ============================================================
    LIGHTBOX
    ============================================================ */
-function Lightbox({
-  src,
-  alt,
-  onClose,
-}: {
-  src: string | null;
-  alt: string;
-  onClose: () => void;
-}) {
+function Lightbox({ src, alt, onClose }: { src: string | null; alt: string; onClose: () => void }) {
   useEffect(() => {
     if (!src) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -328,8 +325,7 @@ function BroadwayPage() {
                 <em
                   className="italic text-accent"
                   style={{
-                    textShadow:
-                      "0 2px 8px rgba(0,0,0,0.55), 0 1px 2px rgba(0,0,0,0.65)",
+                    textShadow: "0 2px 8px rgba(255, 214, 102, 0.55), 0 1px 2px rgba(255, 200, 60, 0.45)",
                   }}
                 >
                   historic
@@ -338,8 +334,7 @@ function BroadwayPage() {
               </h1>
               <p className="mt-4 max-w-xl text-white/85 text-sm md:text-base">
                 Four areas reborn within an existing historic home — kitchen, primary bath,
-                secondary bath and powder room — where architectural character meets modern
-                comfort.
+                secondary bath and powder room — where architectural character meets modern comfort.
               </p>
             </div>
           </div>
@@ -359,49 +354,49 @@ function BroadwayPage() {
               functionality, comfort and refined finishes.
             </p>
             <p className="mt-4 text-muted-foreground">
-              Every intervention was guided by a single principle: <strong>respect the original
-              details</strong> while allowing contemporary materials and functional improvements to
-              carry the home into its next chapter.
+              Every intervention was guided by a single principle:{" "}
+              <strong>respect the original details</strong> while allowing contemporary materials
+              and functional improvements to carry the home into its next chapter.
             </p>
           </div>
 
           <div className="reveal grid grid-cols-1 sm:grid-cols-2 gap-3">
-  {/* Primera imagen → 3D rendering (tag arriba a la izquierda) */}
-  <button
-    type="button"
-    onClick={() => openLightbox(kitchenImages.d, "Broadway 3D rendering")}
-    className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-muted"
-  >
-    <img
-      src={kitchenImages.d}
-      alt="Broadway 3D rendering detail"
-      loading="lazy"
-      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-    />
-    <span className="absolute top-2 left-2 z-10 rounded-full bg-black/65 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-white backdrop-blur-sm">
-      3D Rendering
-    </span>
-    <span className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
-  </button>
+            {/* Primera imagen → 3D rendering (tag arriba a la izquierda) */}
+            <button
+              type="button"
+              onClick={() => openLightbox(kitchenImages.d, "Broadway 3D rendering")}
+              className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-muted"
+            >
+              <img
+                src={kitchenImages.d}
+                alt="Broadway 3D rendering detail"
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <span className="absolute top-2 left-2 z-10 rounded-full bg-black/65 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-white backdrop-blur-sm">
+                3D Rendering
+              </span>
+              <span className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
+            </button>
 
-  {/* Segunda imagen → Real (tag arriba a la izquierda) */}
-  <button
-    type="button"
-    onClick={() => openLightbox(kitchenTallImages[0], "Broadway real photo")}
-    className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-muted"
-  >
-    <img
-      src={kitchenTallImages[0]}
-      alt="Broadway real photo detail"
-      loading="lazy"
-      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-    />
-    <span className="absolute top-2 left-2 z-10 rounded-full bg-emerald-600/85 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-white backdrop-blur-sm">
-      Real
-    </span>
-    <span className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
-  </button>
-</div>
+            {/* Segunda imagen → Real (tag arriba a la izquierda) */}
+            <button
+              type="button"
+              onClick={() => openLightbox(kitchenTallImages[0], "Broadway real photo")}
+              className="group relative aspect-[4/3] overflow-hidden rounded-lg bg-muted"
+            >
+              <img
+                src={kitchenTallImages[0]}
+                alt="Broadway real photo detail"
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <span className="absolute top-2 left-2 z-10 rounded-full bg-emerald-600/85 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-white backdrop-blur-sm">
+                Real
+              </span>
+              <span className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors" />
+            </button>
+          </div>
         </section>
 
         {/* ============ SCOPE OF WORK ============ */}
@@ -417,26 +412,22 @@ function BroadwayPage() {
             {[
               {
                 title: "Kitchen",
-                body:
-                  "Cabinetry, countertops, backsplash, appliances, lighting, plumbing fixtures and space planning.",
+                body: "Cabinetry, countertops, backsplash, appliances, lighting, plumbing fixtures and space planning.",
                 img: kitchenImages.d,
               },
               {
                 title: "Primary Bathroom",
-                body:
-                  "Shower, vanity, flooring, plumbing fixtures, lighting and finishes.",
+                body: "Shower, vanity, flooring, plumbing fixtures, lighting and finishes.",
                 img: primaryBathImage,
               },
               {
                 title: "Secondary Bathroom",
-                body:
-                  "Renovation of fixtures, cabinetry, tile, lighting and finishes.",
+                body: "Renovation of fixtures, cabinetry, tile, lighting and finishes.",
                 img: secondaryBathImage,
               },
               {
                 title: "Powder Room",
-                body:
-                  "Vanity, toilet, decorative finishes, lighting and accessories.",
+                body: "Vanity, toilet, decorative finishes, lighting and accessories.",
                 img: powderRoomImage,
               },
             ].map((item, i) => (
@@ -580,9 +571,9 @@ function BroadwayPage() {
                 materials and functional improvements.
               </p>
               <p>
-                The result is a renovation that feels inevitable — as though the new work had
-                always belonged — while quietly upgrading how the home performs for the family who
-                lives in it today.
+                The result is a renovation that feels inevitable — as though the new work had always
+                belonged — while quietly upgrading how the home performs for the family who lives in
+                it today.
               </p>
               <ul className="grid grid-cols-2 gap-3 pt-2 text-sm">
                 {[
