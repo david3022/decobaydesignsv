@@ -1,7 +1,7 @@
 export function Consultation() {
   return (
     <section id="consultation" className="py-28 md:py-40 px-6 lg:px-10">
-      <div className="max-w-5xl mx-auto">
+      {/* <div className="max-w-5xl mx-auto">
         <p className="kicker reveal reveal-fade"> — Start</p>
         <h2 className="reveal reveal-up mt-4 text-4xl md:text-6xl max-w-3xl">
           Ready to bring your <em className="italic text-accent">vision</em> to life?
@@ -33,7 +33,7 @@ export function Consultation() {
             </a>
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }
