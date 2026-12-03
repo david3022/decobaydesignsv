@@ -37,7 +37,7 @@ function ComingSoon() {
     <main className="min-h-screen bg-background text-foreground flex flex-col items-center justify-center px-6 text-center">
       <div className="max-w-2xl mx-auto">
         <p className="text-sm md:text-base tracking-[0.3em] uppercase text-muted-foreground">
-          Architectural &amp; Interior Design Firm
+          
         </p>
 
         <h1 className="mt-6 text-5xl md:text-7xl lg:text-8xl leading-[0.95] font-display">
@@ -52,7 +52,7 @@ function ComingSoon() {
 
         <p className="mt-6 text-lg md:text-xl text-muted-foreground leading-relaxed">
           Our website is currently under construction. We'll be back soon with a fresh look and
-          everything you need to know about our architectural and interior design services across
+          everything you need to know our services across
           the Bay Area.
         </p>
 
@@ -67,7 +67,7 @@ function ComingSoon() {
         </p>
 
         <p className="mt-16 text-xs tracking-[0.2em] uppercase text-muted-foreground/70">
-          © {new Date().getFullYear()} DECOBAY Interiors LLC · San Ramon, CA
+          © {new Date().getFullYear()} DECOBAY Interiors LLC 
         </p>
       </div>
     </main>
