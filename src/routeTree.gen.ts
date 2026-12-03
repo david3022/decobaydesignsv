@@ -16,6 +16,7 @@ import { Route as BerkeleyRouteImport } from './routes/berkeley'
 import { Route as BroadwayRouteImport } from './routes/broadway'
 import { Route as FremontRouteImport } from './routes/fremont'
 import { Route as HardscapeRouteImport } from './routes/hardscape'
+import { Route as Index2RouteImport } from './routes/index2'
 import { Route as JourneyRouteImport } from './routes/journey'
 import { Route as KatAndAdamRouteImport } from './routes/katAndAdam'
 import { Route as LinksRouteImport } from './routes/links'
@@ -62,6 +63,11 @@ const FremontRoute = FremontRouteImport.update({
 const HardscapeRoute = HardscapeRouteImport.update({
   id: '/hardscape',
   path: '/hardscape',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Index2Route = Index2RouteImport.update({
+  id: '/index2',
+  path: '/index2',
   getParentRoute: () => rootRouteImport,
 } as any)
 const JourneyRoute = JourneyRouteImport.update({
@@ -133,6 +139,7 @@ export interface FileRoutesByFullPath {
   '/broadway': typeof BroadwayRoute
   '/fremont': typeof FremontRoute
   '/hardscape': typeof HardscapeRoute
+  '/index2': typeof Index2Route
   '/journey': typeof JourneyRoute
   '/katAndAdam': typeof KatAndAdamRoute
   '/links': typeof LinksRoute
@@ -154,6 +161,7 @@ export interface FileRoutesByTo {
   '/broadway': typeof BroadwayRoute
   '/fremont': typeof FremontRoute
   '/hardscape': typeof HardscapeRoute
+  '/index2': typeof Index2Route
   '/journey': typeof JourneyRoute
   '/katAndAdam': typeof KatAndAdamRoute
   '/links': typeof LinksRoute
@@ -176,6 +184,7 @@ export interface FileRoutesById {
   '/broadway': typeof BroadwayRoute
   '/fremont': typeof FremontRoute
   '/hardscape': typeof HardscapeRoute
+  '/index2': typeof Index2Route
   '/journey': typeof JourneyRoute
   '/katAndAdam': typeof KatAndAdamRoute
   '/links': typeof LinksRoute
@@ -199,6 +208,7 @@ export interface FileRouteTypes {
     | '/broadway'
     | '/fremont'
     | '/hardscape'
+    | '/index2'
     | '/journey'
     | '/katAndAdam'
     | '/links'
@@ -220,6 +230,7 @@ export interface FileRouteTypes {
     | '/broadway'
     | '/fremont'
     | '/hardscape'
+    | '/index2'
     | '/journey'
     | '/katAndAdam'
     | '/links'
@@ -241,6 +252,7 @@ export interface FileRouteTypes {
     | '/broadway'
     | '/fremont'
     | '/hardscape'
+    | '/index2'
     | '/journey'
     | '/katAndAdam'
     | '/links'
@@ -263,6 +275,7 @@ export interface RootRouteChildren {
   BroadwayRoute: typeof BroadwayRoute
   FremontRoute: typeof FremontRoute
   HardscapeRoute: typeof HardscapeRoute
+  Index2Route: typeof Index2Route
   JourneyRoute: typeof JourneyRoute
   KatAndAdamRoute: typeof KatAndAdamRoute
   LinksRoute: typeof LinksRoute
@@ -326,6 +339,13 @@ declare module '@tanstack/react-router' {
       path: '/hardscape'
       fullPath: '/hardscape'
       preLoaderRoute: typeof HardscapeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/index2': {
+      id: '/index2'
+      path: '/index2'
+      fullPath: '/index2'
+      preLoaderRoute: typeof Index2RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/journey': {
@@ -423,6 +443,7 @@ const rootRouteChildren: RootRouteChildren = {
   BroadwayRoute: BroadwayRoute,
   FremontRoute: FremontRoute,
   HardscapeRoute: HardscapeRoute,
+  Index2Route: Index2Route,
   JourneyRoute: JourneyRoute,
   KatAndAdamRoute: KatAndAdamRoute,
   LinksRoute: LinksRoute,
