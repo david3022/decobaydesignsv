@@ -374,7 +374,7 @@ export const Route = createFileRoute("/berkeley")({
       {
         name: "description",
         content:
-          "Palmetto Berkeley: A modern architectural & interior design project by DECOBAY Interiors located in Berkeley, California.",
+          "Palmetto Berkeley: A modern Residential & Commercial design project by DECOBAY Interiors located in Berkeley, California.",
       },
       {
         name: "keywords",

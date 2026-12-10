@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "DECOBAY Interiors is an architectural & interior design firm, creating warm, timeless homes and commercial spaces across the Bay Area.",
+          "DECOBAY Interiors is an Residential & Commercial design firm, creating warm, timeless homes and commercial spaces across the Bay Area.",
       },
       { name: "author", content: "DECOBAY Interiors LLC" },
       { property: "og:site_name", content: "DECOBAY Interiors LLC" },

@@ -14,9 +14,9 @@ import commercial from "@/assets/hardscape/hardscape9.jpg";
 const SITE_URL = "https://decobayinteriors.com";
 const PAGE_TITLE = "DECOBAY Interiors LLC";
 const PAGE_DESCRIPTION =
-  "DECOBAY Interiors is an architectural & interior design firm in San Ramon, CA. Full-home design, remodels, procurement and commercial interiors across Danville, Walnut Creek, Pleasanton and the Bay Area. Book a free 30-minute consultation.";
+  "DECOBAY Interiors is an Residential & Commercial design firm in San Ramon, CA. Full-home design, remodels, procurement and commercial interiors across Danville, Walnut Creek, Pleasanton and the Bay Area. Book a free 30-minute consultation.";
 const SHARE_DESCRIPTION =
-  "Architectural & interior designs — warm, timeless homes and commercial spaces. Book a free 30-minute consultation.";
+  "Residential & Commercial designs — warm, timeless homes and commercial spaces. Book a free 30-minute consultation.";
 const OG_IMAGE = `${SITE_URL}${hero}`;
 
 export const Route = createFileRoute("/index2")({
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/index2")({
           name: "DECOBAY Interiors",
           legalName: "DECOBAY Interiors LLC",
           description:
-            "Architectural & interior design firm in CA offering full-home design, construction documentation, procurement and commercial interiors across the Bay Area.",
+            "Residential & Commercial design firm in CA offering full-home design, construction documentation, procurement and commercial interiors across the Bay Area.",
           url: `${SITE_URL}/`,
           image: OG_IMAGE,
           priceRange: "$$",
@@ -84,7 +84,7 @@ export const Route = createFileRoute("/index2")({
           ],
           hasOfferCatalog: {
             "@type": "OfferCatalog",
-            name: "Architectural & Interior design services",
+            name: "Residential & Commercial design services",
             itemListElement: [
               "Architectural & full-home design",
               "Construction documentation",
@@ -580,7 +580,7 @@ function Index() {
 //       {
 //         name: "description",
 //         content:
-//           "California Architectural & Interior Design Firm offering full-service architectural design, construction documentation, procurement, and project management for residential and commercial spaces. Book a free 30-minute consultation.",
+//           "California Residential & Commercial Design Firm offering full-service architectural design, construction documentation, procurement, and project management for residential and commercial spaces. Book a free 30-minute consultation.",
 //       },
 //       {
 //         name: "keywords",
@@ -594,7 +594,7 @@ function Index() {
 //       {
 //         property: "og:description",
 //         content:
-//           "California Architectural & Interior Design Firm offering full-service architectural design, construction documentation, procurement, and timeless residential and commercial spaces.",
+//           "California Residential & Commercial Design Firm offering full-service architectural design, construction documentation, procurement, and timeless residential and commercial spaces.",
 //       },
 //       { property: "og:type", content: "website" },
 //       { property: "og:url", content: "https://decobayinteriors.com/" },
@@ -611,7 +611,7 @@ function Index() {
 //       {
 //         name: "twitter:description",
 //         content:
-//           "California Architectural & Interior Design Firm. Architectural design, construction documents, procurement, and commercial interiors. Book a free consultation.",
+//           "California Residential & Commercial Design Firm. Architectural design, construction documents, procurement, and commercial interiors. Book a free consultation.",
 //       },
 //       {
 //         name: "twitter:image",
@@ -636,7 +636,7 @@ function Index() {
 //           "@type": "InteriorDesignStudio",
 //           name: "DECOBAY Interiors",
 //           description:
-//             "California Architectural & Interior Design Firm offering architectural design, construction documentation, procurement, and residential and commercial interior design services.",
+//             "California Residential & Commercial Design Firm offering architectural design, construction documentation, procurement, and residential and commercial interior design services.",
 //           areaServed: { "@type": "State", name: "California" },
 //           url: "https://decobayinteriors.com/",
 //           image:
@@ -651,7 +651,7 @@ function Index() {
 //           address: { "@type": "PostalAddress", addressRegion: "CA", addressCountry: "US" },
 //           hasOfferCatalog: {
 //             "@type": "OfferCatalog",
-//             name: "Architectural & Interior design services",
+//             name: "Residential & Commercial design services",
 //             itemListElement: [
 //               "Architectural & full-home design",
 //               "Construction documentation",

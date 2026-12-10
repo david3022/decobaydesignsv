@@ -14,7 +14,7 @@ export function Footer() {
             DECOBAY Interiors LLC — All Rights Reserved
           </p>
           <p className="text-muted-foreground text-sm mt-1">
-            Architectural & Interior Design Firm · California, USA 3032 Promontory Cir San Ramon, CA 94583
+            Residential & Commercial Design Firm · California, USA 3032 Promontory Cir San Ramon, CA 94583
           </p>
           
           {/* Sello BBB */}
@@ -124,7 +124,7 @@ export function Footer() {
 //             DECOBAY Interiors LLC — All Rights Reserved
 //           </p>
 //           <p className="text-muted-foreground text-sm mt-1">
-//             Architectural & Interior Design Firm · California, USA 3032 Promontory Cir San Ramon, CA
+//             Residential & Commercial Design Firm · California, USA 3032 Promontory Cir San Ramon, CA
 //             94583
 //           </p>
 //         </div>
