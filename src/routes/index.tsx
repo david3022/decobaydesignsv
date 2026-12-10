@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 const SITE_URL = "https://decobayinteriors.com";
 const PAGE_TITLE = "DECOBAY Interiors LLC — Coming Soon";
 const PAGE_DESCRIPTION =
-  "We're working on our new website. DECOBAY Interiors — Residential & Commercial design firm in San Ramon, CA. Back soon.";
+  "We're working on our new website. DECOBAY Interiors — Residential & Commercial design firm in CA. Back soon.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
