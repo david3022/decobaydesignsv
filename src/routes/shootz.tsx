@@ -49,12 +49,12 @@ function ExtendedStorySection() {
       <div className="reveal reveal-up mt-14 md:mt-20">
         <div className="grid grid-cols-12 gap-6 md:gap-8 items-start">
           
-          {/* Columna izquierda: 3 imágenes */}
+          {/* Columna izquierda: 3 imágenes — OUTDOORS */}
           <div className="col-span-12 md:col-span-6 space-y-6 md:space-y-8">
             <div className="relative overflow-hidden rounded-sm border border-border/50">
               <img
-                src="https://live.staticflickr.com/65535/55703273156_0073a7f80f_b.jpg"
-                alt="Commercial space — SHOOTZ"
+                src="https://live.staticflickr.com/65535/55703382958_f33b1e5246_b.jpg"
+                alt="SHOOTZ outdoor area"
                 loading="lazy"
                 className="w-full aspect-[16/9] object-cover"
               />
@@ -65,6 +65,19 @@ function ExtendedStorySection() {
             
             <div className="relative overflow-hidden rounded-sm border border-border/50 md:ml-4">
               <img
+                src="https://live.staticflickr.com/65535/55703382953_b9524d7817_b.jpg"
+                alt="SHOOTZ outdoor seating detail"
+                loading="lazy"
+                className="w-full aspect-[16/9] object-cover"
+              />
+              <div className="absolute bottom-3 left-3 px-2 py-1 rounded-sm text-[0.65rem] tracking-wider uppercase backdrop-blur bg-black/40 text-white">
+                Outdoors
+              </div>
+            </div>
+
+            {/* Imagen de counter/interior (antes mal etiquetada como Outdoors) */}
+            <div className="relative overflow-hidden rounded-sm border border-border/50 md:ml-2">
+              <img
                 src="https://live.staticflickr.com/65535/55703459479_84f8d2615d_b.jpg"
                 alt="SHOOTZ counter and seating detail"
                 loading="lazy"
@@ -74,23 +87,24 @@ function ExtendedStorySection() {
                 Counter · flow
               </div>
             </div>
+          </div>
 
-            <div className="relative overflow-hidden rounded-sm border border-border/50 md:ml-2">
+          {/* Columna derecha: 3 imágenes — INTERIORES */}
+          <div className="col-span-12 md:col-span-6 space-y-6 md:space-y-8 md:-mt-10">
+            {/* Imagen de lobby/interior (antes mal etiquetada como Outdoors) */}
+            <div className="relative overflow-hidden rounded-sm border border-border/50">
               <img
-                src={heroImage}
-                alt="SHOOTZ dining area with warm lighting"
+                src="https://live.staticflickr.com/65535/55703273156_0073a7f80f_b.jpg"
+                alt="SHOOTZ commercial space"
                 loading="lazy"
                 className="w-full aspect-[16/9] object-cover"
               />
               <div className="absolute bottom-3 left-3 px-2 py-1 rounded-sm text-[0.65rem] tracking-wider uppercase backdrop-blur bg-black/40 text-white">
-                Outdoors
+                Interior
               </div>
             </div>
-          </div>
-
-          {/* Columna derecha: 2 imágenes */}
-          <div className="col-span-12 md:col-span-6 space-y-6 md:space-y-8 md:-mt-10">
-            <div className="relative overflow-hidden rounded-sm border border-border/50">
+            
+            <div className="relative overflow-hidden rounded-sm border border-border/50 md:ml-6">
               <img
                 src="https://live.staticflickr.com/65535/55703459509_dab384caac_b.jpg"
                 alt="Commercial kitchen interior — SHOOTZ"
@@ -101,10 +115,10 @@ function ExtendedStorySection() {
                 Kitchen
               </div>
             </div>
-            
-            <div className="relative overflow-hidden rounded-sm border border-border/50 md:ml-6">
+
+            <div className="relative overflow-hidden rounded-sm border border-border/50 md:ml-2">
               <img
-                src="https://live.staticflickr.com/65535/55595417881_befb954613_b.jpg" 
+                src="https://live.staticflickr.com/65535/55595417881_befb954613_b.jpg"
                 alt="Kitchen prep area and equipment"
                 loading="lazy"
                 className="w-full aspect-[16/9] object-cover"

@@ -171,7 +171,7 @@ function OverviewSection() {
       <div className="relative max-w-7xl mx-auto">
         <div className="flex items-end justify-between flex-wrap gap-6 mb-14">
           <div>
-            <p className="kicker reveal reveal-fade">07 — Architecture & Interior Design</p>
+            <p className="kicker reveal reveal-fade">07 — Residential & Commercial Design</p>
             <h2 className="reveal reveal-up mt-4 text-4xl md:text-6xl">
               <em className="italic text-accent">Palmetto</em> Berkeley
             </h2>
@@ -370,7 +370,7 @@ function PalmettoBerkeleyPage() {
 export const Route = createFileRoute("/berkeley")({
   head: () => ({
     meta: [
-      { title: "Palmetto Berkeley — Architecture & Interiors | DECOBAY Interiors LLC" },
+      { title: "Palmetto Berkeley — Residential & Commercials | DECOBAY Interiors LLC" },
       {
         name: "description",
         content:
@@ -381,7 +381,7 @@ export const Route = createFileRoute("/berkeley")({
         content:
           "Palmetto Berkeley, architecture, interior design, Berkeley California, DECOBAY Interiors, residential architecture",
       },
-      { property: "og:title", content: "Palmetto Berkeley — Architecture & Interior Design" },
+      { property: "og:title", content: "Palmetto Berkeley — Residential & Commercial Design" },
       {
         property: "og:description",
         content:
