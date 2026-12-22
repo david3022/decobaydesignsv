@@ -234,7 +234,7 @@ function MixedGallery() {
       <div className="mt-10 bg-muted/30 rounded-lg p-5 sm:p-6 md:p-8 border border-border/50 max-w-4xl mx-auto">
         <p className="text-sm text-muted-foreground leading-relaxed text-center md:text-left">
           <span className="font-medium text-foreground">
-            Design &amp; construction integrity.
+            Design integrity.
           </span>{" "}
           Every detail — from the flow of the lobby to the efficiency of the kitchen — was
           coordinated by DECOBAY Interiors LLC. The commercial design balances high-volume
@@ -537,7 +537,7 @@ function SHOOTZSection() {
               Designed for the brand.
             </h3>
             <p className="text-sm text-muted-foreground mt-4 leading-relaxed max-w-xl">
-              DECOBAY handled the full design and construction of the SHOOTZ commercial space —
+              DECOBAY handled the full design of the SHOOTZ commercial space —
               from layout and flow to finishes and brand identity. The result is a fast-casual
               environment that feels warm, fast, and unmistakably SHOOTZ.
             </p>
