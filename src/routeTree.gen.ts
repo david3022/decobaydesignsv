@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as PrivacyPolicyRouteImport } from './routes/PrivacyPolicy'
 import { Route as TermsAndConditionsRouteImport } from './routes/TermsAndConditions'
 import { Route as BerkeleyRouteImport } from './routes/berkeley'
+import { Route as BreamallRouteImport } from './routes/breamall'
 import { Route as BroadwayRouteImport } from './routes/broadway'
 import { Route as FremontRouteImport } from './routes/fremont'
 import { Route as HardscapeRouteImport } from './routes/hardscape'
@@ -48,6 +49,11 @@ const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
 const BerkeleyRoute = BerkeleyRouteImport.update({
   id: '/berkeley',
   path: '/berkeley',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BreamallRoute = BreamallRouteImport.update({
+  id: '/breamall',
+  path: '/breamall',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BroadwayRoute = BroadwayRouteImport.update({
@@ -136,6 +142,7 @@ export interface FileRoutesByFullPath {
   '/PrivacyPolicy': typeof PrivacyPolicyRoute
   '/TermsAndConditions': typeof TermsAndConditionsRoute
   '/berkeley': typeof BerkeleyRoute
+  '/breamall': typeof BreamallRoute
   '/broadway': typeof BroadwayRoute
   '/fremont': typeof FremontRoute
   '/hardscape': typeof HardscapeRoute
@@ -158,6 +165,7 @@ export interface FileRoutesByTo {
   '/PrivacyPolicy': typeof PrivacyPolicyRoute
   '/TermsAndConditions': typeof TermsAndConditionsRoute
   '/berkeley': typeof BerkeleyRoute
+  '/breamall': typeof BreamallRoute
   '/broadway': typeof BroadwayRoute
   '/fremont': typeof FremontRoute
   '/hardscape': typeof HardscapeRoute
@@ -181,6 +189,7 @@ export interface FileRoutesById {
   '/PrivacyPolicy': typeof PrivacyPolicyRoute
   '/TermsAndConditions': typeof TermsAndConditionsRoute
   '/berkeley': typeof BerkeleyRoute
+  '/breamall': typeof BreamallRoute
   '/broadway': typeof BroadwayRoute
   '/fremont': typeof FremontRoute
   '/hardscape': typeof HardscapeRoute
@@ -205,6 +214,7 @@ export interface FileRouteTypes {
     | '/PrivacyPolicy'
     | '/TermsAndConditions'
     | '/berkeley'
+    | '/breamall'
     | '/broadway'
     | '/fremont'
     | '/hardscape'
@@ -227,6 +237,7 @@ export interface FileRouteTypes {
     | '/PrivacyPolicy'
     | '/TermsAndConditions'
     | '/berkeley'
+    | '/breamall'
     | '/broadway'
     | '/fremont'
     | '/hardscape'
@@ -249,6 +260,7 @@ export interface FileRouteTypes {
     | '/PrivacyPolicy'
     | '/TermsAndConditions'
     | '/berkeley'
+    | '/breamall'
     | '/broadway'
     | '/fremont'
     | '/hardscape'
@@ -272,6 +284,7 @@ export interface RootRouteChildren {
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   BerkeleyRoute: typeof BerkeleyRoute
+  BreamallRoute: typeof BreamallRoute
   BroadwayRoute: typeof BroadwayRoute
   FremontRoute: typeof FremontRoute
   HardscapeRoute: typeof HardscapeRoute
@@ -318,6 +331,13 @@ declare module '@tanstack/react-router' {
       path: '/berkeley'
       fullPath: '/berkeley'
       preLoaderRoute: typeof BerkeleyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/breamall': {
+      id: '/breamall'
+      path: '/breamall'
+      fullPath: '/breamall'
+      preLoaderRoute: typeof BreamallRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/broadway': {
@@ -440,6 +460,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   TermsAndConditionsRoute: TermsAndConditionsRoute,
   BerkeleyRoute: BerkeleyRoute,
+  BreamallRoute: BreamallRoute,
   BroadwayRoute: BroadwayRoute,
   FremontRoute: FremontRoute,
   HardscapeRoute: HardscapeRoute,
