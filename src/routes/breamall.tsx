@@ -28,34 +28,33 @@ import { Consultation } from "@/components/consultation";
 
 // Brea Mall image imports
 import banner from "@/assets/breamall/design.jpeg";
-import counter1 from "@/assets/breamall/counter.jpeg";
-import counter2 from "@/assets/breamall/counter2.jpeg";
-import counter3 from "@/assets/breamall/counter3.jpeg";
+import counter1 from "@/assets/breamall/new/1.jpeg";
+import counter2 from "@/assets/breamall/new/2.jpeg";
+import counter3 from "@/assets/breamall/new/3.jpeg";
 import social from "@/assets/breamall/social.jpeg";
 import projectVideo from "@/assets/breamall/video.mp4";
 
 // 16 project images: DECOBAY_PS BREA MALL_26.12.22_page-0001 ... page-0015
 // (page-0001 through page-0015 = 15, plus one more = 16)
-import p01 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0001.jpg";
-import p02 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0002.jpg";
-import p03 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0003.jpg";
-import p04 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0004.jpg";
-import p05 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0005.jpg";
-import p06 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0006.jpg";
-import p07 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0007.jpg";
-import p08 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0008.jpg";
-import p09 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0009.jpg";
-import p10 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0010.jpg";
-import p11 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0011.jpg";
-import p12 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0012.jpg";
-import p13 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0013.jpg";
-import p14 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0014.jpg";
-import p15 from "@/assets/breamall/DECOBAY_PS BREA MALL_26.12.22_page-0015.jpg";
+import p01 from "@/assets/breamall/new/01.jpg";
+import p02 from "@/assets/breamall/new/02.jpg";
+import p03 from "@/assets/breamall/new/03.jpg";
+import p04 from "@/assets/breamall/new/04.jpg";
+import p05 from "@/assets/breamall/new/05.jpg";
+import p06 from "@/assets/breamall/new/06.jpg";
+import p07 from "@/assets/breamall/new/07.jpg";
+import p08 from "@/assets/breamall/new/08.jpg";
+import p09 from "@/assets/breamall/new/09.jpg";
+import p10 from "@/assets/breamall/new/10.jpg";
+import p11 from "@/assets/breamall/new/11.jpg";
+import p12 from "@/assets/breamall/new/12.jpg";
+import p13 from "@/assets/breamall/new/13.jpg";
+import p14 from "@/assets/breamall/new/14.jpg";
 
 
 const galleryImages = [
   p01, p02, p03, p04, p05, p06, p07, p08,
-  p09, p10, p11, p12, p13, p14, p15
+  p09, p10, p11, p12, p13, p14
 ];
 
 // ─── Parallax wrapper ────────────────────────────────────────────────
